@@ -1,0 +1,8 @@
+# executable program file
+bin/
+
+# object file to support the compilation of the application
+obj/
+
+# log files to keep track on server and client activity
+logs/
