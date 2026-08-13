@@ -6,3 +6,6 @@ obj/
 
 # log files to keep track on server and client activity
 logs/
+
+# keep secrets and environment variables
+config/.env
