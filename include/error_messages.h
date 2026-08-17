@@ -1,0 +1,1 @@
+#define ERROR_COMMAND_NOT_FOUND "AsciiSocket [ERROR]: command not found!\n"

@@ -1,0 +1,1 @@
+#define INFO_QUIT_MESSAGE "AsciiSocket server [INFO]: session closed successfully!\n"
