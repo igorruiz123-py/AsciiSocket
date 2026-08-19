@@ -24,7 +24,42 @@ $(TARGET_SERVER): $(OBJ_FILES)
 ../obj/handle_client_functions.o: ../src/handle_client_functions.c
 	$(CC) $(CFLAGS) -c ../src/handle_client_functions.c -o ../obj/handle_client_functions.o
 
-.PHONY: build clean
+.PHONY: build clean setup
+
+setup:
+
+	@if [ -d ../bin ]; then \
+		echo "$(YELLOW) [INFO] bin/ directory already exists. $(RESET)\n"; \
+	else \
+		echo "$(YELLOW) [INFO] making bin/ directory... $(RESET)\n"; \
+		mkdir ../bin; \
+		echo "$(GREEN) [OK] bin/ directory made. $(RESET)\n"; \
+	fi
+
+	@if [ -d ../obj ]; then \
+		echo "$(YELLOW) [INFO] obj/ directory already exists. $(RESET)\n"; \
+	else \
+		echo "$(YELLOW) [INFO] making obj/ directory... $(RESET)\n"; \
+		mkdir ../obj; \
+		echo "$(GREEN) [OK] obj/ directory made. $(RESET)\n"; \
+	fi
+
+	@if [ -d ../logs ]; then \
+		echo "$(YELLOW) [INFO] logs/ directory already exists. $(RESET)\n"; \
+	else \
+		echo "$(YELLOW) [INFO] making logs/ directory and server_trail.log file... $(RESET)\n"; \
+		mkdir ../logs; \
+		touch ../logs/server_trail.log; \
+		echo "$(GREEN) [OK] logs/ directory and server_trail.log made. $(RESET)\n"; \
+	fi
+
+	@if [ -f ../config/.env ]; then \
+		echo "$(YELLOW) [INFO] config/.env file already exists. $(RESET)\n"; \
+	else \
+		echo "$(YELLOW) [INFO] making .env file... $(RESET)\n"; \
+		touch ../config/.env; \
+		echo "$(GREEN) [OK] .env file made. $(RESET)\n"; \
+	fi
 
 clean:
 	@printf "$(YELLOW) [INFO] removing compiled program... $(RESET)\n"
