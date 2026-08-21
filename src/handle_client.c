@@ -53,6 +53,246 @@ int handle_client_interaction(int client_sockfd, FILE *server_log, client_sessio
                     return 0;
                 }
 
+                else if (parse_status == HELP_OK)
+                {
+                    run_help_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CLEAR_OK)
+                {
+                    run_clear_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BAT_OK)
+                {
+                    run_asciiart_bat_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BEAR_OK)
+                {
+                    run_asciiart_bear_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BEAVER_OK)
+                {
+                    run_asciiart_beaver_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BIRD_OK)
+                {
+                    run_asciiart_bird_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BISON_OK)
+                {
+                    run_asciiart_bison_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CAMEL_OK)
+                {
+                    run_asciiart_camel_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CAT_OK)
+                {
+                    run_asciiart_cat_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == COW_OK)
+                {
+                    run_asciiart_cow_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == DOG_OK)
+                {
+                    run_asciiart_dog_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == DOLPHIN_OK)
+                {
+                    run_asciiart_dolphin_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == ELEPHANT_OK)
+                {
+                    run_asciiart_elephant_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == FISH_OK)
+                {
+                    run_asciiart_fish_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == FROG_OK)
+                {
+                    run_asciiart_frog_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == HORSE_OK)
+                {
+                    run_asciiart_horse_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == MONKEY_OK)
+                {
+                    run_asciiart_monkey_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == RABBIT_OK)
+                {
+                    run_asciiart_rabbit_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == RHINO_OK)
+                {
+                    run_asciiart_rhino_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BRIDGE_OK)
+                {
+                    run_asciiart_bridge_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BUILDING_OK)
+                {
+                    run_asciiart_building_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CASTLE_OK)
+                {
+                    run_asciiart_castle_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CHURCH_OK)
+                {
+                    run_asciiart_church_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == HOUSE_OK)
+                {
+                    run_asciiart_house_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == TEMPLE_OK)
+                {
+                    run_asciiart_temple_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == LAPTOP_OK)
+                {
+                    run_asciiart_laptop_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == DESKTOP_OK)
+                {
+                    run_asciiart_desktop_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == SERVER_OK)
+                {
+                    run_asciiart_server_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == APPLE_OK)
+                {
+                    run_asciiart_apple_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BEER_OK)
+                {
+                    run_asciiart_beer_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == COFFEE_OK)
+                {
+                    run_asciiart_coffee_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BEACH_OK)
+                {
+                    run_asciiart_beach_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == DESERT_OK)
+                {
+                    run_asciiart_desert_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == ISLAND_OK)
+                {
+                    run_asciiart_island_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == MOUNTAIN_OK)
+                {
+                    run_asciiart_mountain_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == RAIN_OK)
+                {
+                    run_asciiart_rain_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == AIRPLANE_OK)
+                {
+                    run_asciiart_airplane_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BIKE_OK)
+                {
+                    run_asciiart_bike_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == BOAT_OK)
+                {
+                    run_asciiart_boat_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
+                else if (parse_status == CAR_OK)
+                {
+                    run_asciiart_car_command(client_sockfd, server_log, client_session);
+                    send_prompt(client_sockfd);
+                }
+
                 else if (parse_status == COMMAND_NOT_FOUND_OK)
                 {
                     run_command_not_found_command(client_sockfd, server_log, client_session);
